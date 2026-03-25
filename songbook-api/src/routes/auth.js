@@ -1,7 +1,7 @@
 import { z } from 'zod';
 import bcrypt from 'bcrypt';
-import { db } from '../db/client.js';
-import { users } from '../db/schema.js';
+import { db } from '../../db/client.js';
+import { users } from '../../db/schema.js';
 import { eq } from 'drizzle-orm';
 import { conflict, unauthorized, validationError } from '../lib/errors.js';
 

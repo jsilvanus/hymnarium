@@ -2,7 +2,7 @@ import 'dotenv/config';
 
 /** @type {import('drizzle-kit').Config} */
 export default {
-  schema: './src/db/schema.js',
+  schema: './db/schema.js',
   out: './migrations',
   dialect: 'sqlite',
   dbCredentials: {

@@ -8,6 +8,7 @@ import songsRoutes from './routes/songs.js';
 import lyricsRoutes from './routes/lyrics.js';
 import notesRoutes from './routes/notes.js';
 import sessionsRoutes from './routes/sessions.js';
+import apiKeysRoutes from './routes/apikeys.js';
 
 const fastify = Fastify({ logger: true });
 
@@ -21,6 +22,7 @@ await fastify.register(songsRoutes);
 await fastify.register(lyricsRoutes);
 await fastify.register(notesRoutes);
 await fastify.register(sessionsRoutes);
+await fastify.register(apiKeysRoutes);
 
 fastify.setErrorHandler((error, request, reply) => {
   fastify.log.error(error);

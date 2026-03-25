@@ -58,3 +58,13 @@ export const sessionSongs = sqliteTable('session_songs', {
   position: integer('position').notNull(),
   addedAt: integer('added_at').notNull(),
 });
+
+export const apiKeys = sqliteTable('api_keys', {
+  id: text('id').primaryKey(),
+  userId: text('user_id').notNull().references(() => users.id),
+  keyHash: text('key_hash').notNull(),
+  label: text('label').notNull(),
+  createdAt: integer('created_at').notNull(),
+  lastUsedAt: integer('last_used_at'),
+  revokedAt: integer('revoked_at'),
+});

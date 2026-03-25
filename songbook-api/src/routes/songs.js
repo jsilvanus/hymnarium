@@ -1,6 +1,6 @@
 import { z } from 'zod';
-import { db } from '../db/client.js';
-import { songs, users, lyrics, notes, sessionSongs } from '../db/schema.js';
+import { db } from '../../db/client.js';
+import { songs, users, lyrics, notes, sessionSongs } from '../../db/schema.js';
 import { eq, and, or, like, sql } from 'drizzle-orm';
 import { notFound, forbidden, conflict, validationError } from '../lib/errors.js';
 
